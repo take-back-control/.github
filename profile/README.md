@@ -15,6 +15,6 @@ Mail, Calendar and Contacts, and Eltrix are part of the project.
 
 ## Existing open-source MCPs
 
-These repositories are currently hosted on Julian's GitHub:
+These repositories are currently hosted on GitHub:
 
-[Matrix MCP](https://github.com/jlxq0/matrix-mcp) · [JMAP MCP](https://github.com/jlxq0/jmap-mcp) · [CardDAV MCP](https://github.com/jlxq0/carddav-mcp) · [CalDAV MCP](https://github.com/jlxq0/caldav-mcp) · [Typst MCP](https://github.com/jlxq0/typst-mcp) · [Withings MCP](https://github.com/jlxq0/withings-mcp)
+[Matrix MCP](https://github.com/jlxq0/matrix-mcp) · [JMAP MCP](https://github.com/take-back-control/jmap-mcp) · [CardDAV MCP](https://github.com/take-back-control/carddav-mcp) · [CalDAV MCP](https://github.com/take-back-control/caldav-mcp) · [Typst MCP](https://github.com/take-back-control/typst-mcp) · [Withings MCP](https://github.com/take-back-control/withings-mcp)
