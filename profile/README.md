@@ -11,7 +11,7 @@ The operating system direction being explored is Linux-based and agent-driven.
 
 ## Apps in development
 
-Mail, Calendar and Contacts, and Eltrix are part of the project.
+Simple Collaboration, comprising Simple Mail, Simple Calendar and Simple Contacts, and Eltrix are part of the project.
 
 ## Existing open-source MCPs
 
